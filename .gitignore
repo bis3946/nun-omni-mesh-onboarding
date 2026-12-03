@@ -1,0 +1,9 @@
+__pycache__/
+
+# Secrets — never commit
+*.wallet.json
+.*_wallet.json
+.env
+.env.*
+**/.env_secrets
+**/private_seed*

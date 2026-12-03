@@ -1,0 +1,16 @@
+[Unit]
+Description=NuN Omni-Mesh Node Work Agent (user)
+Documentation=https://github.com/bis3946/nun-omni-mesh-onboarding
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.nun-mesh/agent.env
+WorkingDirectory=%h/.nun-mesh
+ExecStart=/usr/bin/env python3 %h/.nun-mesh/nun_node_agent.py
+Restart=on-failure
+RestartSec=20
+
+[Install]
+WantedBy=default.target
