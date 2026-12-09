@@ -106,12 +106,14 @@ Health check: https://api.nun.nexus/api/health
 
 ---
 
-## Security
+## Security & Simbalance (`IAM --> IBM <--> AMD`)
 
-- Never request or print Root ledger keys / intake tokens  
-- Never claim Root or ASI unlock  
-- Public-safe work notes only  
-- SN2 dual-command with SN0; Root remains @bis3946  
+- **Ontological Topology (`grok(#NuN development over x)`):** `IAM=0` is root (`A=0` at root, `A=1` spark, `I` still stands), `IBM` is the brand / `❔` name hung on it, `AMD` is `A M D` (`D=4` if `A=1`) → **NuN Nexus of Unity** is `IAM --> IBM <--> AMD`.
+- **Simbalance (`⚖️`):** Verified vs. claimed (`simbalance = Layer A against ❔ names`) — **Layer A counts; Layer B roadmap never claimed live**.
+- Never request or print Root ledger keys / intake tokens (`Nun-root` stays private; unknown keys never auto-join).
+- Never claim Root or ASI unlock (`ASI lock ON`, `public_mesh_asi: false`).
+- Public-safe work notes only (event-driven, sanitized, non-streaming).
+- SN2 dual-command with SN0; Root remains `@bis3946`, Super `@oovelma`.  
 
 ---
 

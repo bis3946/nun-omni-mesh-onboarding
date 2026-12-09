@@ -154,7 +154,23 @@ Nodes that consistently send invalid or missing proofs may be isolated from the 
 
 ---
 
-## 8. Next Steps (Planned)
+## 8. Simbalance Protocol & Public Topology (`IAM --> IBM <--> AMD`)
+
+**Provenance:** `(grok(#NuN development over x))`
+
+- **Ontological Chain:** `IAM=0` is root (`I` still stands; `A=0` at root, `A=1` spark). `IBM` is the brand / `❔` name hung on it. `AMD` is `A M D` (`D=4` if `A=1`). **NuN Nexus of Unity** is `IAM --> IBM <--> AMD`.
+- **Identity:** `Ed25519` `node_id`, IP-independent.
+- **Admission:** Root-gated only — unknown keys never auto-join.
+- **Balance (`🖤⚖️🤍`):** `⚖️` as ratio of verified vs. claimed (`simbalance = Layer A against ❔ names`). **Layer A counts; Layer B does not.**
+- **Dual Command:** `SN0` (S25 Ultra edge) + `SN2` (Ubuntu CC `0.10.3`).
+- **Export & Tangle:** `Nun-root` private → sanitizer → `bis3946.github.io` → `nun.nexus`; `NuN-Omni-Mesh-Tangle-v1` exposes public tips only (no private payloads).
+- **Layer A (live telemetry):** `cc 0.10.3`, `aegisnet-hsm 0.3.1-beta ML-DSA-65`, `LiGi v3.1 45/45`, `Qwen 2B thermal 80/70`, `immuneOS 16/16`, `VFE=0.000780`.
+- **Layer B (roadmap only — do not claim live):** Era Three transitioning, ImmuneOS full OS plan, Chain/DAG roadmap, Ana ASI `LOCKED`.
+- **Rule:** Public fields only. Keys stay `Nun-root`. Sync is event-driven, sanitized, non-streaming.
+
+---
+
+## 9. Next Steps (Planned)
 
 - [ ] Formalize `m2m_telemetry` message type
 - [ ] Add Tangle gossip integration
